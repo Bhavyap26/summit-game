@@ -1,0 +1,32 @@
+{
+  "name": "summit",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -b && vite build",
+    "build:portal": "tsc -b && vite build --mode portal --outDir dist-portal",
+    "package:portal": "npm run build:portal && node scripts/package-portal.mjs",
+    "preview": "vite preview",
+    "typecheck": "tsc -b",
+    "package:pages": "npm run build && node scripts/package-pages.mjs"
+  },
+  "dependencies": {
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.3.5",
+    "@types/node": "^26.6.11",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.0",
+    "tailwindcss": "^4.3.5",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.0"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
